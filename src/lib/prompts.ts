@@ -72,5 +72,14 @@ export const promptCategories: { name: string, prompts: Prompt[] }[] = [
       { id: 'comedy-3', text: "A ghost is trying to haunt their old house but the new tenants are professional comedians who think the haunting is an elaborate prank.", category: 'Comedy' },
       { id: 'comedy-4', text: "Due to a clerical error, a powerful demon is summoned to work in a customer service call center.", category: 'Comedy' },
     ],
+  },
+  {
+    name: "Web Development",
+    prompts: [
+        { id: 'webdev-1', text: "Build a portfolio website for a freelance photographer, with a gallery and contact form.", category: 'Web Development' },
+        { id: 'webdev-2', text: "Create a single-page application for a recipe blog, including search and filtering functionality.", category: 'Web Development' },
+        { id: 'webdev-3', text: "Develop an e-commerce site for a small business selling handmade soaps, with a shopping cart and checkout process.", category: 'Web Development' },
+        { id: 'webdev-4', text: "Design and code a weather app that uses a public API to display the current weather and a 5-day forecast.", category: 'Web Development' },
+    ],
   }
 ];
