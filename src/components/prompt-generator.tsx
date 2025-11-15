@@ -119,7 +119,7 @@ export default function PromptGenerator() {
       <div className="mt-8">
         {isLoading && <LoadingQuill />}
         {generatedPrompt && (
-            <div className="animate-in fade-in-50 duration-500">
+            <div className="animate-in fade-in-50 slide-in-from-bottom-5 duration-500">
                 <PromptCard initialPrompt={generatedPrompt} />
             </div>
         )}
