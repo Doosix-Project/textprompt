@@ -8,7 +8,7 @@ import {
 } from '@/components/ui/tabs';
 
 export const metadata = {
-    title: 'Prompt Library - MuseSpark',
+    title: 'Prompt Library - Text Generator',
 };
 
 export default function LibraryPage() {

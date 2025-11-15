@@ -53,7 +53,7 @@ export default function Header() {
       <div className="container flex h-16 items-center">
         <Link href="/" className="mr-6 flex items-center gap-2 font-headline text-lg font-bold">
           <Feather className="h-6 w-6 text-primary" />
-          <span>MuseSpark</span>
+          <span>Text Generator</span>
         </Link>
         <nav className="hidden items-center space-x-2 md:flex">
           {navItems.map((item) => (
@@ -71,7 +71,7 @@ export default function Header() {
             <SheetContent side="left">
                 <Link href="/" className="mr-6 flex items-center gap-2 font-headline text-lg font-bold mb-4">
                     <Feather className="h-6 w-6 text-primary" />
-                    <span>MuseSpark</span>
+                    <span>Text Generator</span>
                 </Link>
               <nav className="flex flex-col space-y-2">
                 {navItems.map((item) => (
