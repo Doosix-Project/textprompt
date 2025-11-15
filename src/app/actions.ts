@@ -3,9 +3,9 @@
 import { generateCreativeWritingPrompt } from "@/ai/flows/generate-creative-writing-prompt";
 import { expandPromptWithDetails } from "@/ai/flows/expand-prompt-with-details";
 
-export async function generatePrompt(keywords: string, theme: string) {
+export async function generatePrompt(keywords: string) {
   try {
-    const result = await generateCreativeWritingPrompt({ keywords, theme });
+    const result = await generateCreativeWritingPrompt({ keywords });
     return { success: true, prompt: result.prompt };
   } catch (error) {
     console.error("Generation failed", error);

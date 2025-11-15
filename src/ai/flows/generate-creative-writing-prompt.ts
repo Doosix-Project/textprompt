@@ -2,7 +2,7 @@
 /**
  * @fileOverview Creative writing prompt generator.
  *
- * - generateCreativeWritingPrompt - A function that generates a creative writing prompt based on keywords and themes.
+ * - generateCreativeWritingPrompt - A function that generates a creative writing prompt based on keywords.
  * - GenerateCreativeWritingPromptInput - The input type for the generateCreativeWritingPrompt function.
  * - GenerateCreativeWritingPromptOutput - The return type for the generateCreativeWritingPrompt function.
  */
@@ -11,8 +11,7 @@ import {ai} from '@/ai/genkit';
 import {z} from 'genkit';
 
 const GenerateCreativeWritingPromptInputSchema = z.object({
-  keywords: z.string().describe('Keywords to inspire the prompt, separated by commas.'),
-  theme: z.string().describe('Theme of the prompt.'),
+  keywords: z.string().describe('Keywords to inspire the prompt, separated by commas. Can be empty for a random prompt.'),
 });
 export type GenerateCreativeWritingPromptInput = z.infer<typeof GenerateCreativeWritingPromptInputSchema>;
 
@@ -31,10 +30,9 @@ const prompt = ai.definePrompt({
   name: 'generateCreativeWritingPromptPrompt',
   input: {schema: GenerateCreativeWritingPromptInputSchema},
   output: {schema: GenerateCreativeWritingPromptOutputSchema},
-  prompt: `You are a creative writing prompt generator. Generate a creative writing prompt based on the following keywords and theme.
+  prompt: `You are a creative writing prompt generator. Generate a creative writing prompt. If keywords are provided, base the prompt on them.
 
 Keywords: {{{keywords}}}
-Theme: {{{theme}}}
 
 Prompt:`,
 });
