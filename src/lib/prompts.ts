@@ -80,6 +80,10 @@ export const promptCategories: { name: string, prompts: Prompt[] }[] = [
         { id: 'webdev-2', text: "Create a single-page application for a recipe blog, including search and filtering functionality.", category: 'Web Development' },
         { id: 'webdev-3', text: "Develop an e-commerce site for a small business selling handmade soaps, with a shopping cart and checkout process.", category: 'Web Development' },
         { id: 'webdev-4', text: "Design and code a weather app that uses a public API to display the current weather and a 5-day forecast.", category: 'Web Development' },
+        { id: 'webdev-5', text: "Build a real-time chat application using WebSockets.", category: 'Web Development' },
+        { id: 'webdev-6', text: "Create a to-do list app with features for adding, editing, and deleting tasks.", category: 'Web Development' },
+        { id: 'webdev-7', text: "Develop a markdown previewer that converts markdown text into HTML in real-time.", category: 'Web Development' },
+        { id: 'webdev-8', text: "Code a simple Pomodoro timer to help with productivity.", category: 'Web Development' },
     ],
   }
 ];
