@@ -1,14 +1,14 @@
 import { promptCategories } from '@/lib/prompts';
 import PromptCard from '@/components/prompt-card';
 import {
-  Tabs,
-  TabsContent,
-  TabsList,
-  TabsTrigger,
-} from '@/components/ui/tabs';
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from '@/components/ui/accordion';
 
 export const metadata = {
-    title: 'Prompt Library - Text Generator',
+  title: 'Prompt Library - Text Generator',
 };
 
 export default function LibraryPage() {
@@ -23,25 +23,27 @@ export default function LibraryPage() {
         </p>
       </div>
 
-      <Tabs defaultValue={promptCategories[0].name} className="w-full">
-        <TabsList className="grid w-full grid-cols-2 md:grid-cols-4 mb-8">
-          {promptCategories.map((category) => (
-            <TabsTrigger key={category.name} value={category.name}>
-              {category.name}
-            </TabsTrigger>
-          ))}
-        </TabsList>
-
+      <Accordion
+        type="single"
+        collapsible
+        className="w-full max-w-4xl mx-auto"
+        defaultValue="Fantasy"
+      >
         {promptCategories.map((category) => (
-          <TabsContent key={category.name} value={category.name}>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-              {category.prompts.map((prompt) => (
-                <PromptCard key={prompt.id} initialPrompt={prompt} />
-              ))}
-            </div>
-          </TabsContent>
+          <AccordionItem key={category.name} value={category.name}>
+            <AccordionTrigger className="text-2xl font-headline hover:no-underline">
+              {category.name}
+            </AccordionTrigger>
+            <AccordionContent>
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 pt-4">
+                {category.prompts.map((prompt) => (
+                  <PromptCard key={prompt.id} initialPrompt={prompt} />
+                ))}
+              </div>
+            </AccordionContent>
+          </AccordionItem>
         ))}
-      </Tabs>
+      </Accordion>
     </div>
   );
 }
